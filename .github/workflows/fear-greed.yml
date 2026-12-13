@@ -26,7 +26,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python fear_greed_alert.py
+       python fear_greed_alert.py --test-mail
 
       - name: Zustand speichern
         run: |
